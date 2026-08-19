@@ -1,7 +1,7 @@
 pySQRL
 ====
 
-**Pyhton SQRL (Secure Quick Reliable Login) Client**
+**Python SQRL (Secure Quick Reliable Login) Client**
 
 
 What is SQRL?
